@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">chuckNorrisDemo</string>
+    <string name="gallery">Галерея</string>
+    <string name="random_fact">Случайный факт</string>
+    <string name="image_description">Картинка события</string>
 </resources>

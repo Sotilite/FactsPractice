@@ -14,6 +14,10 @@ koinCompose = "4.0.0"
 gson = "2.11.0"
 retrofit = "2.11.0"
 
+glide = "5.0.5"
+glide-compose = "1.0.0-beta08"
+swiperefresh = "0.31.0-alpha"
+
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
@@ -36,6 +40,10 @@ androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-
 converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "gson" }
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+glide-compose = { module = "com.github.bumptech.glide:compose", version.ref = "glide-compose" }
+swiperefresh = { module = "com.google.accompanist:accompanist-swiperefresh", version.ref = "swiperefresh" }
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
