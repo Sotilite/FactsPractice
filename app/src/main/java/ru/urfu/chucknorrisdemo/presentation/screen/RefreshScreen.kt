@@ -46,6 +46,15 @@ fun RefreshScreen() {
             ) {
                 currentFact?.let { fact ->
                     Text(
+                        text = fact.name,
+                        modifier = Modifier.fillMaxWidth(),
+                        style = MaterialTheme.typography.titleLarge
+                    )
+                    Spacer(
+                        modifier = Modifier
+                            .height(16.dp)
+                    )
+                    Text(
                         text = fact.description,
                         modifier = Modifier
                             .fillMaxWidth()
